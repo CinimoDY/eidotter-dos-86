@@ -2,7 +2,13 @@
 
 An amber monochrome monitor for the terminal, with the colours that carry meaning (red, green, yellow, blue, cyan) left honest. One token file is the source; a build turns it into a file for each application.
 
-Part of the eiDotter design system's family. Design notes with the reasoning, the palette and a comparison to eiDotter: `docs/design.html`.
+![A Claude Code session in the theme: amber text on a near-black screen, with a red removed line, a green added line and a yellow warning](.github/assets/dos-86.png)
+
+<sub>The specimen from the design notes, drawn in a browser. It shows the colours and an approximation of the monitor effect.</sub>
+
+![The seven brightness steps of the amber, from the screen colour #050300 to white #FFFCF7](.github/assets/amber-steps.png)
+
+Part of the [eiDotter](https://github.com/CinimoDY/eiDotter) design system's family. Design notes with the reasoning, the palette and a comparison to eiDotter: `docs/design.html`.
 
 ## Install
 
